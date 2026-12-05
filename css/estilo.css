@@ -35,3 +35,23 @@
 .action-rules { padding-left: 1.4rem; margin: 1.2rem 0 0; display: grid; gap: .75rem; }
 .action-rules li { padding-left: .25rem; line-height: 1.6; }
 .action-rules li::marker { color: #dc3545; }
+
+/* Regulamento oficial de punições — estilos isolados */
+.penalty-chapter .penalty-legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.penalty-chapter .penalty-table{overflow-x:auto;border:1px solid #343438;border-top:3px solid var(--red);border-radius:8px;margin:12px 0 24px;background:#111113;box-shadow:0 8px 24px #0003}
+.penalty-chapter .penalty-table table{margin:0;border:0;width:100%;font-size:13px}
+.penalty-chapter .penalty-table thead th{background:#251013;color:#f7d9dc;font-size:11px;letter-spacing:.09em;text-transform:uppercase;padding:15px 13px;text-align:center}
+.penalty-chapter .penalty-table thead th:first-child{text-align:left}
+.penalty-chapter .penalty-table tbody th{background:transparent;text-transform:none;letter-spacing:0;font-size:13px;color:#eee;text-align:left;font-weight:600;width:40%;padding:13px}
+.penalty-chapter .penalty-table tbody td{padding:12px 10px;text-align:center;border-top:1px solid #29292d}
+.penalty-chapter .penalty-table tbody th{border-top:1px solid #29292d}
+.penalty-chapter .penalty-table tbody tr:nth-child(even){background:#171719}
+.penalty-chapter .penalty-table tbody tr:hover{background:#211719}
+.penalty-chapter .penalty-table tbody tr:hover td{background:transparent}
+.penalty-chapter .penalty-value{display:inline-block;font-size:12px;font-weight:700;line-height:1.35;padding:6px 10px;border-radius:5px;border:1px solid #36363c;color:#d5d5da;background:#202024;font-variant-numeric:tabular-nums;white-space:nowrap}
+.penalty-chapter .penalty-value.minutes{color:#e0e0e7;background:#242429;border-color:#414149}
+.penalty-chapter .penalty-value.days{color:#ffd19a;background:#302217;border-color:#68472b}
+.penalty-chapter .penalty-value.permanent{color:#ffb4ba;background:#400f16;border-color:#8a2934}
+.penalty-chapter .penalty-value.none{background:transparent;border-color:transparent;color:#85858d}
+.penalty-chapter .penalty-table:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+@media(max-width:560px){.penalty-chapter .penalty-table table{min-width:450px}.penalty-chapter .penalty-table table:has(th:nth-child(3)){min-width:490px}.penalty-chapter .penalty-table tbody th{width:35%}.penalty-chapter .penalty-value{padding:5px 7px;font-size:11px}}
