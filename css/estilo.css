@@ -76,3 +76,14 @@
 
 /* Numeração dos capítulos no grupo de Roleplay. */
 .toc-roleplay .toc-actions-list a span{width:18px;flex:none}
+
+/* Índice hierárquico: os grupos ocupam um único número no nível principal. */
+.toc-actions-toggle{display:grid;grid-template-columns:18px minmax(0,1fr) 8px;gap:12px;align-items:baseline;padding:6px 14px;font-weight:600;line-height:1.35}
+.toc-parent-num{font:700 13px/1 var(--display);color:#6f6f77;font-variant-numeric:tabular-nums}
+.toc-actions-toggle.active .toc-parent-num{color:var(--red2)}
+.toc-actions-chevron{align-self:center;justify-self:end;margin:0}
+.toc-actions-list{margin:3px 0 5px 23px}
+.toc-actions-list a{display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;padding:6px 10px 6px 12px;align-items:baseline;overflow-wrap:normal}
+.toc-actions-list a span,.toc-roleplay .toc-actions-list a span{width:auto;font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.quick-num{white-space:nowrap;font-size:14px}
+@media(max-width:900px){.toc-actions-toggle{padding:10px 14px;font-size:13px}.toc-actions-list a{padding:10px 10px 10px 12px}}
