@@ -73,3 +73,6 @@
 .toc-actions-list a{padding-left:12px;gap:8px}
 .toc-actions-list a span{width:10px}
 @media(max-width:900px){.toc-actions-toggle{margin:0;border-left:0;border-bottom:1px solid #1f1f23;padding:11px 14px}.toc-actions-toggle.active{background:#2a0c0e}}
+
+/* Numeração dos capítulos no grupo de Roleplay. */
+.toc-roleplay .toc-actions-list a span{width:18px;flex:none}

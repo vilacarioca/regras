@@ -28,3 +28,9 @@ Foi criado o capítulo independente `#guerra-faccoes` logo após as regras de fa
 - Duração máxima de 2 horas (120 minutos).
 - Proibida a entrada de membros de facções em favelas rivais fora de uma guerra oficial autorizada e em andamento. A atuação policial permanece regida por suas regras específicas.
 - Atualizados os parâmetros e as regras correspondentes; os demais capítulos foram preservados.
+
+## Organização do índice — Regras de Roleplay
+Os 13 capítulos de Roleplay estão reunidos em um menu expansível, com abertura automática ao acessar um link direto ou realizar uma busca correspondente. Safezones permanece fora do grupo e passa a ser o capítulo 18. Os textos, as punições e os identificadores dos capítulos foram preservados.
+
+## Revenge Kill (10/12/2026)
+Incluído o capítulo 17 no menu Regras de Roleplay, com as três regras fornecidas. A numeração posterior foi atualizada e a numeração das ações foi preservada.
