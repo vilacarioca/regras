@@ -4,6 +4,15 @@ const norm = (value) => Array.from(String(value || ""), normChar).join("");
 
 const chapters = Array.from(document.querySelectorAll(".chapter"));
 const tocLinks = Array.from(document.querySelectorAll(".toc a"));
+const actionsMenu = $("toc-actions");
+const actionsToggle = $("toc-actions-toggle");
+const isActionLink = (link) => !!link && actionsMenu.contains(link);
+const openActionsForHash = () => {
+  const link = tocLinks.find((a) => a.getAttribute("href") === location.hash);
+  if (isActionLink(link)) actionsMenu.open = true;
+};
+openActionsForHash();
+window.addEventListener("hashchange", openActionsForHash);
 const linkFor = (chapter) => tocLinks.find((a) => a.getAttribute("href") === "#" + chapter.id);
 const chapterText = new Map(chapters.map((c) => [c, norm(c.textContent)]));
 const canHighlight = typeof CSS !== "undefined" && CSS.highlights && typeof Highlight !== "undefined";
@@ -40,6 +49,7 @@ function buscar() {
     c.hidden = !visible;
     linkFor(c).classList.toggle("dim", !!query && !visible);
   });
+  if (query && found.some((c) => isActionLink(linkFor(c)))) actionsMenu.open = true;
   $("empty-state").hidden = found.length > 0;
   $("search-status").textContent = query ? `${found.length} ${found.length === 1 ? "capítulo encontrado" : "capítulos encontrados"}` : "";
   marcar(query, found);
@@ -66,7 +76,9 @@ const observer = new IntersectionObserver((entries) => {
     if (!entry.isIntersecting) return;
     const link = linkFor(entry.target);
     tocLinks.forEach((a) => a.classList.toggle("active", a === link));
-    mostrarNoIndice(link);
+    const action = isActionLink(link);
+    actionsToggle.classList.toggle("active", action);
+    mostrarNoIndice(action && !actionsMenu.open ? actionsToggle : link);
   });
 }, { rootMargin: "-25% 0px -65% 0px" });
 chapters.forEach((c) => observer.observe(c));
