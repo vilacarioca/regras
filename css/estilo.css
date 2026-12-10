@@ -55,3 +55,21 @@
 .penalty-chapter .penalty-value.none{background:transparent;border-color:transparent;color:#85858d}
 .penalty-chapter .penalty-table:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
 @media(max-width:560px){.penalty-chapter .penalty-table table{min-width:450px}.penalty-chapter .penalty-table table:has(th:nth-child(3)){min-width:490px}.penalty-chapter .penalty-table tbody th{width:35%}.penalty-chapter .penalty-value{padding:5px 7px;font-size:11px}}
+
+
+/* Índice de ações: seção expansível, com a mesma identidade do menu. */
+.toc-actions{margin:0;min-width:0}
+.toc-actions-toggle{display:flex;align-items:center;gap:12px;list-style:none;cursor:pointer;padding:7px 14px;margin-left:-1px;border-left:2px solid transparent;color:#a9a9b1;font-size:12.5px;font-weight:700;line-height:1.35;transition:color .2s,background .2s}
+.toc-actions-toggle::-webkit-details-marker{display:none}
+.toc-actions-toggle::marker{content:""}
+.toc-actions-toggle:hover,.toc-actions[open]>.toc-actions-toggle{color:#fff}
+.toc-actions-icon{width:18px;flex:none;height:12px;position:relative}
+.toc-actions-icon::before{content:"";position:absolute;left:3px;top:1px;width:10px;height:10px;border:1px solid currentColor;border-radius:2px;color:#6f6f77}
+.toc-actions-chevron{width:7px;height:7px;flex:none;margin-left:auto;margin-right:2px;border-right:2px solid var(--red2);border-bottom:2px solid var(--red2);transform:rotate(45deg);transition:transform .2s}
+.toc-actions[open]>.toc-actions-toggle .toc-actions-chevron{transform:rotate(225deg)}
+.toc-actions-toggle.active{color:#fff;border-left-color:var(--red2);background:linear-gradient(90deg,#e5121a1f,transparent)}
+.toc-actions-toggle.active .toc-actions-icon::before{color:var(--red2)}
+.toc-actions-list{margin:3px 0 5px 23px;border-left:1px solid #343439}
+.toc-actions-list a{padding-left:12px;gap:8px}
+.toc-actions-list a span{width:10px}
+@media(max-width:900px){.toc-actions-toggle{margin:0;border-left:0;border-bottom:1px solid #1f1f23;padding:11px 14px}.toc-actions-toggle.active{background:#2a0c0e}}
