@@ -1,6 +1,6 @@
-# Livro de Regras Vila Carioca
+# Livro de Regras República RP
 
-Site estático com o livro de regras dos jogadores da Vila Carioca, no mesmo visual dos sites de denúncias e de regras da staff (preto, branco e vermelho). Tem índice lateral agrupado (Introdução, Regras e Ações) que acompanha a leitura, busca em todas as regras com os termos marcados e layout para celular.
+Site estático com o livro de regras dos jogadores da República RP, no mesmo visual dos sites de denúncias e de regras da staff (preto, branco e verde-lima). Tem índice lateral agrupado (Introdução, Regras e Ações) que acompanha a leitura, busca em todas as regras com os termos marcados e layout para celular.
 
 O texto segue o GitBook original dos players: introdução, Monitoramento e produção de provas, capítulos 1 a 24, Regra de ações e as regras de cada ação (Caixa Eletrônico, Caixa Registradora, Caminhão Cegonha, Joalheria, Banco de Paleto, Nióbio e Assalto a cidadãos). Duas diferenças em relação ao GitBook: denúncias e reports de bugs são feitos pelo ticket (regra 4 do Discord), e o acesso policial ao celular é pedido pelo comando da Polícia (regra 5 do Celular), em vez de citar personagens.
 
@@ -34,3 +34,6 @@ Os 13 capítulos de Roleplay estão reunidos em um menu expansível, com abertur
 
 ## Revenge Kill (10/12/2026)
 Incluído o capítulo 17 no menu Regras de Roleplay, com as três regras fornecidas. A numeração posterior foi atualizada e a numeração das ações foi preservada.
+
+## Identidade visual República RP (24/12/2026)
+Paleta verde-lima, preto e branco, logotipo e favicon da República RP, títulos e referências à marca atualizados. Avisos e punições continuam com cores semânticas (vermelho e âmbar). O conteúdo normativo e o JavaScript original foram preservados.
